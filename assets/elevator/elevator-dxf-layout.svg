@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-labelledby="t d">
+<title id="t">Elevator door and cabin layout</title><desc id="d">Two-dimensional preview redrawn from the supplied DXF geometry, with door overall width 850 millimetres, height 2100 millimetres, and cabin plan 1100 by 1400 millimetres. Not a certified lift design.</desc>
+<rect width="1800" height="1200" fill="#f4f7fb"/><rect x="35" y="30" width="1730" height="1140" rx="30" fill="#fff" stroke="#d9e3ed" stroke-width="2"/>
+<g font-family="Arial,sans-serif"><text x="90" y="115" font-size="42" font-weight="700" fill="#182e4a">ELEVATOR DOOR &amp; CABIN LAYOUT</text><text x="92" y="160" font-size="22" fill="#657a91">DXF-based 2D geometry preview | Dimensions in millimetres</text><path d="M90 190H1710" stroke="#dce5ef" stroke-width="3"/>
+<rect x="90" y="240" width="760" height="780" rx="24" fill="#fbfdff" stroke="#dce5ef" stroke-width="2"/><rect x="950" y="240" width="760" height="780" rx="24" fill="#fbfdff" stroke="#dce5ef" stroke-width="2"/>
+<text x="130" y="300" font-size="22" font-weight="700" fill="#1c5e74">01  DOOR ELEVATION</text><text x="990" y="300" font-size="22" font-weight="700" fill="#1c5e74">02  CABIN PLAN</text>
+<!-- door/frame geometry, scaled from DXF 850 x 2100 -->
+<g fill="none" stroke-linejoin="round"><rect x="222" y="320" width="408" height="504" stroke="#183852" stroke-width="9"/><rect x="246" y="320" width="384" height="504" stroke="#168b85" stroke-width="5"/><rect x="246" y="320" width="192" height="504" stroke="#168b85" stroke-width="6"/><rect x="438" y="320" width="192" height="504" stroke="#168b85" stroke-width="6"/></g>
+<path d="M256 572H428M448 572H620" stroke="#c4d6e5" stroke-width="2"/>
+<g font-size="15" fill="#1b7b76" font-weight="700" text-anchor="middle"><text x="342" y="565">DOOR LEAF 1</text><text x="534" y="565">DOOR LEAF 2</text></g>
+<!-- door dimensions -->
+<g stroke="#dd8a23" stroke-width="4" fill="none"><path d="M222 824V905M630 824V905M222 890H630"/><path d="M222 890l16 -9m-16 9l16 9M630 890l-16 -9m16 9l-16 9"/><path d="M222 320H175M222 824H175M165 320V824"/><path d="M165 320l-9 16m9 -16l9 16M165 824l-9 -16m9 16l9 -16"/></g>
+<g fill="#a86111" font-size="20" font-weight="700"><text x="426" y="938" text-anchor="middle">OVERALL WIDTH  850 mm</text><text x="108" y="595" text-anchor="middle" transform="rotate(-90 108 595)">HEIGHT  2100 mm</text></g>
+<!-- cabin 1100 x 1400 -->
+<rect x="1110" y="360" width="440" height="560" fill="none" stroke="#2864c5" stroke-width="8"/><rect x="1132" y="382" width="396" height="516" fill="none" stroke="#9bb7e5" stroke-width="3"/>
+<g fill="#245fbd" font-weight="700" text-anchor="middle"><text x="1330" y="620" font-size="34">CABIN</text><text x="1330" y="670" font-size="22">1100 × 1400 mm</text></g>
+<g stroke="#2864c5" stroke-width="4" fill="none"><path d="M1110 920V986M1550 920V986M1110 974H1550"/><path d="M1110 974l15 -8m-15 8l15 8M1550 974l-15 -8m15 8l-15 8"/><path d="M1550 360H1620M1550 920H1620M1608 360V920"/><path d="M1608 360l-8 15m8 -15l8 15M1608 920l-8 -15m8 15l8 -15"/></g>
+<g fill="#245fbd" font-size="18" font-weight="700"><text x="1330" y="1010" text-anchor="middle">WIDTH  1100 mm</text><text x="1675" y="670" text-anchor="middle" transform="rotate(-90 1675 670)">HEIGHT  1400 mm</text></g>
+<rect x="90" y="1070" width="1620" height="58" rx="16" fill="#edf3f9"/><text x="120" y="1107" font-size="16" fill="#526a83">SOURCE: supplied DXF geometry • frame, opening, door leaves, cabin and dimension guides</text><text x="1680" y="1150" text-anchor="end" font-size="13" fill="#7c8da0" font-weight="700">2D LAYOUT PREVIEW — NOT A CERTIFIED LIFT DESIGN OR SAFETY CALCULATION</text></g></svg>
