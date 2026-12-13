@@ -6,6 +6,8 @@
 
 Sonora is an independent music-discovery prototype. Given a selected track, it retrieves tracks with nearby numerical audio-feature profiles.
 
+![Feature-based retrieval architecture and nine input features](../assets/sonora/feature-retrieval.svg)
+
 ![Sonora project cover](../assets/sonora/cover.png)
 ![Recommendation workflow](../assets/sonora/pipeline.png)
 
