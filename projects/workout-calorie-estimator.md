@@ -8,6 +8,8 @@ A regression project that estimates the calorie value recorded for a workout ses
 
 ![Workout estimator interface](../assets/workout-calorie-estimator/streamlit-interface.png)
 
+![Reported model evaluation and permutation feature importance](../assets/workout-calorie-estimator/model-evaluation.svg)
+
 ## Implementation
 
 - Dataset exploration and preprocessing.
