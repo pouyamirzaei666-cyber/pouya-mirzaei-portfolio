@@ -6,6 +6,8 @@
 
 An end-to-end K-Means workflow that groups customer records by behavioral and transactional patterns. It includes preprocessing, model selection, PCA visualization, a reusable pipeline, Streamlit dashboard, FastAPI inference service, notebook, reports, and automated tests.
 
+![Executive overview with verified cluster sizes and model metrics](../assets/customer-segmentation/executive-overview.svg)
+
 ## Verified results
 
 - 428 sample customer records and 10 numeric model features.
