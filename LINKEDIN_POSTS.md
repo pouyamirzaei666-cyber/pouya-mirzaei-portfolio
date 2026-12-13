@@ -81,35 +81,3 @@ Banaava brings units, residents, recurring charges, payments, expenses, maintena
 The documented 0.3.5 report records 37 passing automated tests. Core data is stored locally in SQLite. SMS recipients and text are prepared in Android's messaging app for the manager to review and send. Cloud sync and automatic background SMS are not claimed features.
 
 #BusinessSoftware #Python #SQLite #Android
-
-## 8. SuccessMoments — Android QA
-
-Reliable mobile releases require repeatable checks, not just a successful build.
-
-For SuccessMoments Royal Dark 3.3.1 RC6, the QA preparation documented checks for core flows, UI regression, storage migration, sharing, responsive layout, and Jalali date conversion.
-
-The validation report records 28/28 core-flow checks, 26/26 UI regression checks, 15/15 storage checks, 17/17 sharing checks, and 13/13 header-layout checks. It also reports 73,414 Jalali date conversions without a mismatch.
-
-The latest checked build completed successfully on 9 December 2026. Real-device and store-release validation remain separate requirements.
-
-#Android #QA #SoftwareTesting #GitHubActions
-
-## 9. Elevator CAD Layout
-
-A clean engineering drawing begins with geometry that can be inspected and measured.
-
-This case study presents a 2D elevator door and cabin layout based on a supplied DXF file. The reviewed geometry includes a door/frame layout of 850 × 2,100 mm and a cabin plan of 1,100 × 1,400 mm.
-
-This is a drawing and geometry-presentation sample—not a complete lift-design package, a safety calculation, or a code-compliance certificate.
-
-#DXF #CAD #EngineeringDrawing #Python
-
-## معرفی کلی — فارسی
-
-در پروژه‌هایم روی یادگیری ماشین کاربردی، تحلیل داده، توسعه نرم‌افزار و اتوماسیون فرایندهای تخصصی کار کرده‌ام؛ از بخش‌بندی مشتری و سیستم‌های جست‌وجو و پیشنهاددهنده تا نرم‌افزار منابع انسانی، مدل‌های رگرسیون و نقشه‌های مهندسی.
-
-تمرکز من فقط ساخت خروجی نیست؛ شناخت مسئله، آماده‌سازی داده، ارزیابی، تست، مستندسازی و بیان محدودیت‌های فنی نیز بخش مهم کار هستند.
-
-برای همکاری در تحلیل داده، مدل‌های ML، سیستم‌های پیشنهاددهنده، داشبوردهای مدیریتی، نرم‌افزارهای عملیاتی و اتوماسیون فرایند آماده گفت‌وگو هستم.
-
-#Python #یادگیری_ماشین #تحلیل_داده #توسعه_نرم_افزار
