@@ -72,11 +72,11 @@ The latest repository snapshot referenced in this portfolio is **3.3.3 RC10**, c
 
 #SoftwareEngineering #Android #QualityAssurance #GitHubActions
 
-## 7. Banaava
+## 7. Binewa
 
 Building management often involves scattered spreadsheets, manual charge calculations, payment records, and maintenance requests.
 
-Banaava brings units, residents, recurring charges, payments, expenses, maintenance requests, monthly reports, CSV export, and backups into one local-first application.
+Binewa brings units, residents, recurring charges, payments, expenses, maintenance requests, monthly reports, CSV export, and backups into one local-first application.
 
 The documented 0.3.5 report records 37 passing automated tests. Core data is stored locally in SQLite. SMS recipients and text are prepared in Android's messaging app for the manager to review and send. Cloud sync and automatic background SMS are not claimed features.
 
