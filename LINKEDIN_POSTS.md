@@ -66,9 +66,9 @@ One important boundary: the payroll rates are configurable examples; tax is ente
 
 A productivity application is more than a collection of screens. Calendar behavior, data persistence, responsive layout, and release quality matter just as much.
 
-Rahfaraz is a Persian RTL productivity platform covering goals, habits, weekly planning, personal finance, and progress reports, with Android and Windows builds.
+Rahfaraz is a Persian RTL productivity platform covering goals, habits, weekly planning, personal finance, and progress reports, with Android and Windows targets.
 
-In the checked 3.3.3 RC9.1 workflow on 12 December 2026, regression checks, Windows EXE build, and Android QA APK build completed successfully. The signed release package job was skipped, so this is a QA milestone—not a store release.
+The latest repository snapshot referenced in this portfolio is **3.3.3 RC10**, committed with responsive UX and cross-platform fixes. This confirms the code snapshot, not a successful RC10 CI run, signed release, store publication, or final real-device acceptance. Those checks must be verified against RC10 before making a release claim.
 
 #SoftwareEngineering #Android #QualityAssurance #GitHubActions
 
