@@ -20,7 +20,7 @@ This portfolio presents **eight selected case studies** through project descript
 | [Workout Calorie Estimator](projects/workout-calorie-estimator.md) | Regression / Predictive Analytics | Linear Regression, MAE, RMSE, R², Streamlit, FastAPI |
 | [Noavaran Payroll](projects/noavaran-payroll.md) | HR / Payroll Desktop Software | Python, Tkinter, SQLite, PDF and Excel exports |
 | [Rahfaraz](projects/rahfaraz-productivity-platform.md) | Desktop & Android Software | Current RC10 repository snapshot; Android and Windows product |
-| [Banaava](projects/banaava-building-management.md) | Business Application | Local-first building management, SQLite, Android |
+| [Binewa](projects/binewa-building-management.md) | Business Application | Local-first building management, SQLite, Android |
 | [Elevator CAD Layout](projects/elevator-cad-layout.md) | Engineering Drawing / DXF | Door and cabin 2D geometry with dimensions in mm |
 
 ## Selected visual previews
