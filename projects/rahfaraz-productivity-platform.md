@@ -6,9 +6,17 @@
 
 Rahfaraz is a Persian right-to-left productivity application for goals, habits, weekly planning, personal finance, and progress reporting.
 
-![Rahfaraz RC11 candidate dashboard — actual application HTML rendered in Chromium for UI regression preview](../assets/rahfaraz/rahfaraz-rc11-ui-preview.webp)
+## Real UI previews — RC11 candidate
 
-*Screenshot provenance: captured from the RC11 candidate's actual application HTML using Chromium/Playwright at a 1365 × 900 viewport. This is a browser-rendered UI capture, not a photograph or capture from a physical Android device.*
+**Desktop viewport — 1365 × 900**
+
+![Rahfaraz RC11 desktop dashboard preview, captured from the actual application HTML in Chromium](../assets/rahfaraz/rahfaraz-rc11-ui-preview.webp)
+
+**Mobile viewport — 390 × 844**
+
+![Rahfaraz RC11 mobile dashboard preview, captured from the responsive application HTML in Chromium](../assets/rahfaraz/rahfaraz-rc11-mobile.webp)
+
+*Screenshot provenance: both images were captured from the RC11 candidate's actual application HTML using Chromium/Playwright at the stated viewport sizes. They are browser-rendered application UI captures, not generated concept art or photographs from physical devices.*
 
 ## Product areas
 
@@ -30,7 +38,7 @@ An **RC11 candidate** is available on branch `feat/rc11-real-screen-onboarding-f
 
 The candidate is submitted in [PR #4](https://github.com/pouyamirzaei666-cyber/rahfaraz-3.3.2-rc7-qa/pull/4), which remains open and unmerged. Its GitHub Actions run [49105491271](https://github.com/pouyamirzaei666-cyber/rahfaraz-3.3.2-rc7-qa/actions/runs/49105491271) completed successfully for the UI, migration, Jalali, browser, and backend checks, and produced Android debug APK and Windows EXE artifacts. The signed Android release job was skipped; this is not a signed store release or proof of final physical-device acceptance.
 
-The screenshot above is a browser-rendered capture of the actual app UI from this RC11 candidate. It is not presented as an RC10 screenshot or as a physical-device image.
+Both images above are browser-rendered captures of the actual app UI from this RC11 candidate. They demonstrate desktop and mobile responsive layouts; neither is presented as an RC10 screenshot or as a physical-device photograph.
 
 **Technical areas:** HTML, CSS, JavaScript, Android packaging, Windows desktop packaging, GitHub Actions, UI regression, data migration, Jalali date handling.
 
@@ -41,7 +49,7 @@ The screenshot above is a browser-rendered capture of the actual app UI from thi
 
 ره‌فراز یک نرم‌افزار بهره‌وری فارسی و راست‌چین برای مدیریت هدف‌ها، عادت‌ها، برنامه‌ریزی هفتگی، امور مالی شخصی و گزارش پیشرفت است و برای اندروید و ویندوز توسعه می‌یابد.
 
-تصویر این صفحه از رابط واقعی برنامه در شاخه آزمایشی **RC11** گرفته شده است؛ فایل HTML برنامه با Chromium و Playwright در اندازه ۱۳۶۵ در ۹۰۰ پیکسل اجرا و ثبت شده است. این تصویر اسکرین‌شات مرورگری از محیط واقعی برنامه است، نه عکس از گوشی فیزیکی.
+در این صفحه هر دو نمای **دسکتاپ** و **موبایل** از رابط واقعی برنامه در شاخه آزمایشی **RC11** قرار گرفته‌اند. تصاویر با اجرای فایل HTML برنامه در Chromium و Playwright ثبت شده‌اند: نمای دسکتاپ در اندازه ۱۳۶۵×۹۰۰ و نمای موبایل در اندازه ۳۹۰×۸۴۴. این‌ها پیش‌نمایش مرورگری رابط واکنش‌گرا هستند، نه تصویر مفهومی یا عکس ثبت‌شده از گوشی فیزیکی.
 
 وضعیت تأییدشده شاخه اصلی مخزن خصوصی همچنان **RC10** است. نسخه **RC11** در شاخه آزمایشی `feat/rc11-real-screen-onboarding-final` با کامیت `248bb67485cb3c07b2f9bd232413acd7fe1274de` قرار دارد و PR شماره ۴ هنوز باز و ادغام‌نشده است.
 
