@@ -4,6 +4,8 @@
 
 [Back to portfolio](../README.md)
 
+![Noavaran static interface preview using fictional sample records](../assets/noavaran/payroll-dashboard-preview.svg)
+
 ![Noavaran payroll workflow overview — a portfolio graphic, not an application screenshot](../assets/noavaran/payroll-overview.svg)
 
 ## Overview
@@ -40,7 +42,7 @@ The calculation rates and default amounts are examples and are configurable. The
 
 ## Demo and source
 
-**Public preview:** payroll workflow graphic and this technical case study.  
+**Public preview:** static interface preview with fictional sample records, plus a workflow graphic and this technical case study. The interface preview is a portfolio illustration based on implemented screens; it is not a screenshot of a live running Windows application.  
 **Live demo:** no public interactive deployment is currently verified.  
 **Source:** original source package is kept privately; no Python files, database, employee records, or executable are published here.
 
