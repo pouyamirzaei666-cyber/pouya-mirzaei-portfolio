@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120" role="img" aria-labelledby="title desc">
+<title id="title">Workout Calorie Estimator model evaluation</title>
+<desc id="desc">Evaluation dashboard showing reported Linear Regression MAE 30.27 calories, RMSE 40.57 calories, R-squared 0.980, train cross-validation test metrics, and permutation feature importance values. Metrics are exploratory because the test split was viewed during model comparison.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1628"/><stop offset="1" stop-color="#132b46"/></linearGradient>
+ <linearGradient id="mint" x1="0" x2="1"><stop stop-color="#69e0c3"/><stop offset="1" stop-color="#4ab7a8"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000" flood-opacity=".18"/></filter>
+</defs>
+<rect width="1800" height="1120" fill="url(#bg)"/>
+<circle cx="1660" cy="90" r="250" fill="#244d6c" opacity=".22"/><circle cx="1650" cy="90" r="165" fill="none" stroke="#69e0c3" stroke-opacity=".15" stroke-width="2"/>
+<text x="90" y="84" fill="#69e0c3" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">APPLIED MACHINE LEARNING · REGRESSION</text>
+<text x="90" y="146" fill="#f2f6fc" font-family="Arial,sans-serif" font-size="45" font-weight="800">WORKOUT CALORIE ESTIMATOR</text>
+<text x="90" y="190" fill="#aebed0" font-family="Arial,sans-serif" font-size="19">Model evaluation · error analysis · feature importance</text>
+
+<!-- KPI panels -->
+<g filter="url(#shadow)">
+ <rect x="90" y="232" width="510" height="176" rx="22" fill="#152b43" stroke="#2b4967"/>
+ <rect x="645" y="232" width="510" height="176" rx="22" fill="#152b43" stroke="#2b4967"/>
+ <rect x="1200" y="232" width="510" height="176" rx="22" fill="#152b43" stroke="#2b4967"/>
+</g>
+<g font-family="Arial,sans-serif">
+ <text x="132" y="282" fill="#a9bdd1" font-size="16" font-weight="700">MEAN ABSOLUTE ERROR</text>
+ <text x="132" y="360" fill="#fff" font-size="58" font-weight="800">30.27</text>
+ <text x="450" y="360" fill="#69e0c3" font-size="20" font-weight="700">kcal</text>
+ <text x="690" y="282" fill="#a9bdd1" font-size="16" font-weight="700">ROOT MEAN SQUARED ERROR</text>
+ <text x="690" y="360" fill="#fff" font-size="58" font-weight="800">40.57</text>
+ <text x="1008" y="360" fill="#69e0c3" font-size="20" font-weight="700">kcal</text>
+ <text x="1245" y="282" fill="#a9bdd1" font-size="16" font-weight="700">COEFFICIENT OF DETERMINATION</text>
+ <text x="1245" y="360" fill="#fff" font-size="58" font-weight="800">0.980</text>
+ <text x="1510" y="360" fill="#69e0c3" font-size="20" font-weight="700">R²</text>
+</g>
+
+<!-- Train CV Test -->
+<rect x="90" y="446" width="730" height="310" rx="22" fill="#f6f9fc"/>
+<text x="130" y="493" fill="#172f49" font-family="Arial,sans-serif" font-size="22" font-weight="800">TRAIN · CROSS-VALIDATION · TEST</text>
+<text x="130" y="524" fill="#6b7f95" font-family="Arial,sans-serif" font-size="13">Selected Linear Regression pipeline · reported split results</text>
+<g font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#52677f">
+ <text x="142" y="577">PARTITION</text><text x="430" y="577">MAE ↓</text><text x="560" y="577">RMSE ↓</text><text x="696" y="577">R² ↑</text>
+</g>
+<g stroke="#dfe7ef" stroke-width="1"><path d="M128 593H780M128 643H780M128 693H780"/></g>
+<g font-family="Arial,sans-serif" font-size="16">
+ <text x="142" y="626" fill="#233d58" font-weight="700">Train</text><text x="430" y="626" fill="#1769d2" font-weight="800">29.56</text><text x="560" y="626" fill="#1769d2" font-weight="800">38.95</text><text x="696" y="626" fill="#159b72" font-weight="800">0.979</text>
+ <text x="142" y="676" fill="#233d58" font-weight="700">5-fold CV mean</text><text x="430" y="676" fill="#1769d2" font-weight="800">30.47</text><text x="560" y="676" fill="#1769d2" font-weight="800">40.00</text><text x="696" y="676" fill="#159b72" font-weight="800">0.978</text>
+ <text x="142" y="726" fill="#233d58" font-weight="700">Test split</text><text x="430" y="726" fill="#1769d2" font-weight="800">30.27</text><text x="560" y="726" fill="#1769d2" font-weight="800">40.57</text><text x="696" y="726" fill="#159b72" font-weight="800">0.980</text>
+</g>
+
+<!-- Feature importance -->
+<rect x="860" y="446" width="850" height="454" rx="22" fill="#f6f9fc"/>
+<text x="900" y="493" fill="#172f49" font-family="Arial,sans-serif" font-size="22" font-weight="800">WHAT INFLUENCES THE MODEL?</text>
+<text x="900" y="524" fill="#6b7f95" font-family="Arial,sans-serif" font-size="13">Permutation importance · increase in test MAE after shuffling (kcal)</text>
+<g font-family="Arial,sans-serif" font-size="15" fill="#334e68">
+ <text x="900" y="587" font-weight="700">Session duration</text>
+ <text x="900" y="652" font-weight="700">Average heart rate</text>
+ <text x="900" y="717" font-weight="700">Age</text>
+ <text x="900" y="782" font-weight="700">Gender</text>
+ <text x="900" y="847" font-weight="700">BMI</text>
+</g>
+<g>
+ <rect x="1120" y="562" width="490" height="32" rx="10" fill="#e5edf5"/><rect x="1120" y="562" width="478" height="32" rx="10" fill="#1769d2"/>
+ <rect x="1120" y="627" width="490" height="32" rx="10" fill="#e5edf5"/><rect x="1120" y="627" width="138" height="32" rx="10" fill="#2b82c9"/>
+ <rect x="1120" y="692" width="490" height="32" rx="10" fill="#e5edf5"/><rect x="1120" y="692" width="53" height="32" rx="10" fill="#43a7b3"/>
+ <rect x="1120" y="757" width="490" height="32" rx="10" fill="#e5edf5"/><rect x="1120" y="757" width="50" height="32" rx="10" fill="#43a7b3"/>
+ <rect x="1120" y="822" width="490" height="32" rx="10" fill="#e5edf5"/><rect x="1120" y="822" width="21" height="32" rx="10" fill="#69b7a3"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="15" font-weight="800" fill="#233d58">
+ <text x="1640" y="585">263.86</text><text x="1640" y="650">76.31</text><text x="1640" y="715">29.48</text><text x="1640" y="780">27.63</text><text x="1640" y="845">11.39</text>
+</g>
+
+<!-- Pipeline and limitation -->
+<rect x="90" y="790" width="730" height="110" rx="22" fill="#152b43" stroke="#2b4967"/>
+<text x="130" y="830" fill="#69e0c3" font-family="Arial,sans-serif" font-size="14" font-weight="800">END-TO-END PIPELINE</text>
+<g font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+ <rect x="128" y="846" width="154" height="36" rx="10" fill="#21435e"/><text x="205" y="870" fill="#fff">14 INPUT FIELDS</text>
+ <text x="301" y="871" fill="#96b3cb" font-size="22">›</text>
+ <rect x="324" y="846" width="168" height="36" rx="10" fill="#21435e"/><text x="408" y="870" fill="#fff">PREPROCESSING</text>
+ <text x="510" y="871" fill="#96b3cb" font-size="22">›</text>
+ <rect x="532" y="846" width="126" height="36" rx="10" fill="#21435e"/><text x="595" y="870" fill="#fff">REGRESSION</text>
+ <text x="678" y="871" fill="#96b3cb" font-size="22">›</text>
+ <rect x="704" y="846" width="92" height="36" rx="10" fill="#21435e"/><text x="750" y="870" fill="#fff">API</text>
+</g>
+<rect x="90" y="936" width="1620" height="126" rx="20" fill="#3b2b1d" stroke="#9e6d34"/>
+<text x="130" y="978" fill="#ffd28c" font-family="Arial,sans-serif" font-size="17" font-weight="800">EVALUATION CAVEAT</text>
+<text x="130" y="1010" fill="#f8e6ce" font-family="Arial,sans-serif" font-size="15">The test split was viewed during model comparison and feature-importance analysis. These metrics are exploratory and may be optimistic;</text>
+<text x="130" y="1037" fill="#f8e6ce" font-family="Arial,sans-serif" font-size="15">a new untouched holdout set is needed. The model estimates dataset-recorded calories, not a person's actual energy expenditure.</text>
+<text x="1670" y="1087" text-anchor="end" fill="#93a9bf" font-family="Arial,sans-serif" font-size="12" font-weight="700">PYTHON · PANDAS · SCIKIT-LEARN · STREAMLIT · FASTAPI</text>
+</svg>
