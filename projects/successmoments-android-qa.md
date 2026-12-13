@@ -6,7 +6,7 @@
 
 This case study documents the Android QA and release-preparation work for SuccessMoments Royal Dark 3.3.1 RC6.
 
-![SuccessMoments app icon — not an app screenshot](../assets/successmoments/app-icon.png)
+![SuccessMoments RC6 QA evidence infographic — not an app screenshot](../assets/successmoments/qa-evidence.svg)
 
 ## QA evidence documented for RC6
 
@@ -25,7 +25,7 @@ This was a QA/debug build, not a signed store release. The project's documentati
 
 **Technical areas:** Android, Gradle, JDK 17, GitHub Actions, UI regression, storage migration, backup/restore, Jalali date conversion.
 
-**Media status:** an app icon is available; actual full-screen screenshots still need to be captured.  
+**Media status:** the public image is a QA evidence infographic, not an app screenshot; actual full-screen captures from a verified build still need to be taken.  
 **Source:** private repository.
 
 ### فارسی
