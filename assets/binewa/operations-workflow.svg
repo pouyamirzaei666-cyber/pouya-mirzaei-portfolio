@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120" role="img" aria-labelledby="title desc">
+<title id="title">Binewa building management workflow</title>
+<desc id="desc">Product workflow diagram for Binewa covering units and residents, recurring charges, full and partial payments, expenses, maintenance requests, reports, local SQLite storage, CSV export and backup. SMS is prepared in Android messaging for manager review; cloud synchronization is not available.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071d24"/><stop offset="1" stop-color="#123a3c"/></linearGradient><linearGradient id="teal" x1="0" x2="1"><stop stop-color="#70dfc4"/><stop offset="1" stop-color="#2cae9c"/></linearGradient><filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="15" flood-color="#000" flood-opacity=".2"/></filter></defs>
+<rect width="1800" height="1120" fill="url(#bg)"/><circle cx="1560" cy="130" r="230" fill="#2b776b" opacity=".18"/><circle cx="1560" cy="130" r="140" fill="none" stroke="#70dfc4" stroke-opacity=".18" stroke-width="2"/>
+<text x="90" y="82" fill="#70dfc4" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">BUSINESS SOFTWARE · ANDROID · LOCAL-FIRST</text>
+<text x="90" y="146" fill="#f2f8f6" font-family="Tahoma,Arial,sans-serif" font-size="48" font-weight="800">Binewa | مدیریت ساختمان</text>
+<text x="94" y="193" fill="#b3cbc7" font-family="Tahoma,Arial,sans-serif" font-size="20">از اطلاعات واحدها تا گردش مالی و پیگیری درخواست‌ها</text>
+<g filter="url(#sh)">
+<rect x="90" y="250" width="365" height="360" rx="24" fill="#f6fbf9"/>
+<rect x="500" y="250" width="365" height="360" rx="24" fill="#f6fbf9"/>
+<rect x="910" y="250" width="365" height="360" rx="24" fill="#f6fbf9"/>
+<rect x="1320" y="250" width="390" height="360" rx="24" fill="#f6fbf9"/>
+</g>
+<g font-family="Tahoma,Arial,sans-serif">
+<g fill="#e0f5ef"><rect x="120" y="282" width="64" height="64" rx="18"/><rect x="530" y="282" width="64" height="64" rx="18"/><rect x="940" y="282" width="64" height="64" rx="18"/><rect x="1350" y="282" width="64" height="64" rx="18"/></g>
+<g fill="#147a70" font-size="20" font-weight="800" text-anchor="middle"><text x="152" y="323">01</text><text x="562" y="323">02</text><text x="972" y="323">03</text><text x="1382" y="323">04</text></g>
+<g fill="#173b3b" font-size="22" font-weight="800"><text x="210" y="318">واحدها و ساکنین</text><text x="620" y="318">شارژ و پرداخت</text><text x="1030" y="318">هزینه و درخواست</text><text x="1440" y="318">گزارش و پشتیبان</text></g>
+<g fill="#617b78" font-size="16"><text x="126" y="395">پرونده واحدها</text><text x="126" y="430">اطلاعات مالک و ساکن</text><text x="126" y="465">وضعیت بدهی هر واحد</text>
+<text x="536" y="395">تعریف شارژ دوره‌ای</text><text x="536" y="430">پرداخت کامل یا جزئی</text><text x="536" y="465">جلوگیری از ثبت تکراری</text>
+<text x="946" y="395">ثبت هزینه‌های ساختمان</text><text x="946" y="430">درخواست تعمیر و پیگیری</text><text x="946" y="465">وضعیت و سابقه درخواست</text>
+<text x="1356" y="395">گزارش ماهانه شمسی</text><text x="1356" y="430">خلاصه مالی و بدهکاران</text><text x="1356" y="465">خروجی CSV و پشتیبان SQLite</text></g>
+<g fill="#169b81" font-size="15" font-weight="700"><text x="126" y="540">مدیریت اطلاعات</text><text x="536" y="540">گردش مالی</text><text x="946" y="540">عملیات ساختمان</text><text x="1356" y="540">کنترل و گزارش</text></g>
+</g>
+<g fill="#70dfc4" font-family="Arial,sans-serif" font-size="40" font-weight="700" text-anchor="middle"><text x="477" y="455">›</text><text x="887" y="455">›</text><text x="1297" y="455">›</text></g>
+
+<rect x="90" y="665" width="1620" height="220" rx="24" fill="#12323a" stroke="#2b6b68" stroke-width="2"/>
+<text x="135" y="718" fill="#70dfc4" font-family="Arial,sans-serif" font-size="18" font-weight="800">DATA &amp; DELIVERY MODEL</text>
+<g font-family="Arial,sans-serif">
+ <rect x="145" y="758" width="410" height="78" rx="16" fill="#1b4850" stroke="#3b8278"/>
+ <text x="350" y="790" fill="#fff" font-size="20" font-weight="800" text-anchor="middle">SQLite · Local storage</text><text x="350" y="818" fill="#b6d6d1" font-size="14" text-anchor="middle">Core building records stay on device</text>
+ <text x="610" y="807" fill="#70dfc4" font-size="34" text-anchor="middle">→</text>
+ <rect x="660" y="758" width="390" height="78" rx="16" fill="#1b4850" stroke="#3b8278"/>
+ <text x="855" y="790" fill="#fff" font-size="20" font-weight="800" text-anchor="middle">CSV · Backup</text><text x="855" y="818" fill="#b6d6d1" font-size="14" text-anchor="middle">Export and local recovery</text>
+ <text x="1105" y="807" fill="#70dfc4" font-size="34" text-anchor="middle">→</text>
+ <rect x="1155" y="758" width="500" height="78" rx="16" fill="#1b4850" stroke="#3b8278"/>
+ <text x="1405" y="790" fill="#fff" font-size="20" font-weight="800" text-anchor="middle">Manager review · SMS app</text><text x="1405" y="818" fill="#b6d6d1" font-size="14" text-anchor="middle">Recipients and message are prepared, not auto-sent</text>
+</g>
+<rect x="90" y="925" width="1620" height="110" rx="20" fill="#3b2b1d" stroke="#9e6d34"/>
+<text x="130" y="966" fill="#ffd28c" font-family="Arial,sans-serif" font-size="16" font-weight="800">VERIFIED SCOPE</text>
+<text x="130" y="997" fill="#f8e6ce" font-family="Tahoma,Arial,sans-serif" font-size="15">نسخه مستند ۰.۳.۵ · ۳۷ تست خودکار موفق · ذخیره‌سازی محلی؛ همگام‌سازی ابری زنده در این نسخه وجود ندارد.</text>
+<text x="130" y="1021" fill="#f8e6ce" font-family="Tahoma,Arial,sans-serif" font-size="14">پیامک در برنامه پیامک اندروید آماده می‌شود و ارسال نهایی با بازبینی مدیر است.</text>
+<text x="1670" y="1080" text-anchor="end" fill="#9ebdb8" font-family="Arial,sans-serif" font-size="12" font-weight="700">PYTHON · FLET · SQLITE · ANDROID</text>
+</svg>
