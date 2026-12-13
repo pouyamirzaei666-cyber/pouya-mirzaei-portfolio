@@ -4,7 +4,7 @@
 
 I build practical software and data-driven solutions: from machine-learning workflows and recommendation systems to business applications, analytics dashboards, APIs, and technical drawing workflows.
 
-This portfolio presents **nine selected case studies** through project descriptions, visual evidence, technical decisions, measurable results, and honest limitations. Application source code, private datasets, credentials, and build-signing assets are not published here.
+This portfolio presents **eight selected case studies** through project descriptions, visual evidence, technical decisions, measurable results, and honest limitations. Application source code, private datasets, credentials, and build-signing assets are not published here.
 
 [فارسی](#نسخه-فارسی) · [LinkedIn profile copy](LINKEDIN_PROFILE.md) · [LinkedIn posts](LINKEDIN_POSTS.md) · [Project catalogue](PROJECT_CATALOG_FA.md)
 
@@ -19,9 +19,8 @@ This portfolio presents **nine selected case studies** through project descripti
 | [Workout Finder ML](projects/workout-finder-ml.md) | Information Retrieval / Search | Word + Character TF-IDF; 582 held-out queries |
 | [Workout Calorie Estimator](projects/workout-calorie-estimator.md) | Regression / Predictive Analytics | Linear Regression, MAE, RMSE, R², Streamlit, FastAPI |
 | [Noavaran Payroll](projects/noavaran-payroll.md) | HR / Payroll Desktop Software | Python, Tkinter, SQLite, PDF and Excel exports |
-| [Rahfaraz](projects/rahfaraz-productivity-platform.md) | Desktop & Android Software | Persian RTL product, automated QA, Windows and Android builds |
+| [Rahfaraz](projects/rahfaraz-productivity-platform.md) | Desktop & Android Software | Current RC10 repository snapshot; Android and Windows product |
 | [Banaava](projects/banaava-building-management.md) | Business Application | Local-first building management, SQLite, Android |
-| [SuccessMoments — Android QA](projects/successmoments-android-qa.md) | Mobile QA / Release Engineering | Android QA build, responsive UI and Jalali date tests |
 | [Elevator CAD Layout](projects/elevator-cad-layout.md) | Engineering Drawing / DXF | Door and cabin 2D geometry with dimensions in mm |
 
 ## Selected visual previews
@@ -33,7 +32,7 @@ This portfolio presents **nine selected case studies** through project descripti
 
 ### Product and business applications
 
-![Rahfaraz desktop dashboard](assets/rahfaraz/desktop-dashboard.png)
+![Rahfaraz RC10 product overview](assets/rahfaraz/rc10-product-overview.svg)
 ![Noavaran payroll workflow](assets/noavaran/payroll-overview.svg)
 
 ### Engineering drawing
@@ -85,7 +84,7 @@ For professional discussion or a similar project, connect through my LinkedIn pr
 
 من روی توسعه راهکارهای کاربردی نرم‌افزاری و داده‌محور کار می‌کنم؛ از یادگیری ماشین و سیستم‌های پیشنهاددهنده تا نرم‌افزارهای مدیریتی، داشبوردهای تحلیلی، API و مستندسازی نقشه‌های مهندسی.
 
-این ویترین شامل **۹ مطالعهٔ موردی منتخب** است. سورس برنامه‌ها، داده‌های خصوصی، اطلاعات پرسنلی، کلیدها و فایل‌های امضا در این مخزن عمومی قرار نمی‌گیرند.
+این ویترین شامل **۸ مطالعهٔ موردی منتخب** است. سورس برنامه‌ها، داده‌های خصوصی، اطلاعات پرسنلی، کلیدها و فایل‌های امضا در این مخزن عمومی قرار نمی‌گیرند.
 
 ### حوزه‌های قابل ارائه
 
