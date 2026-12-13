@@ -6,7 +6,7 @@
 
 A Persian building-management application that organizes units, residents, recurring charges, payments, expenses, maintenance requests, and financial summaries.
 
-![Banaava product identity — not an app screenshot](../assets/banaava/brand-lockup.png)
+![Banaava local-first operations workflow — a portfolio diagram, not an app screenshot](../assets/banaava/operations-workflow.svg)
 
 ## Key capabilities
 
@@ -25,7 +25,7 @@ The documented **0.3.5** test report records **37 passing automated tests**. The
 
 Core records are stored locally. Live cloud synchronization is not available in this version. SMS is prepared in the Android messaging app and must be reviewed and sent by the manager; automatic background SMS delivery is not claimed.
 
-**Media status:** the current public image is product identity artwork, not a screen capture. Real app screenshots still need to be captured.  
+**Media status:** the public image is a workflow diagram based on documented capabilities, not a screen capture. Real Android app screenshots still need to be captured.  
 **Demo:** no verified public interactive demo.  
 **Source:** private repository.
 
